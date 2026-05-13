@@ -750,7 +750,7 @@ let products = [
         keywords: ['descent', 'suits']
     },
     {
-        image: 'images/products/IMG - 20260315 - WA0025.jpg',
+        image: 'images/products/IMG-20260315-WA0025.jpg',
         name: 'Women Flat Shoes',
         description: 'High-quality women flat shoes designed for durability, convenience, and everyday use.',
         price: 'K20 000.00',
@@ -831,7 +831,7 @@ let products = [
         keywords: ['denim', 'fashion', 'jean', 'trousers']
     },
     {
-        image: 'images/products/IMG - 20260331 - WA0017.jpg',
+        image: 'images/products/IMG-20260331-WA0017.jpg',
         name: 'Jean Trousers',
         description: 'High-quality jean trousers designed for durability, convenience, and everyday use.',
         price: 'K55 000.00',
@@ -849,7 +849,7 @@ let products = [
         keywords: ['denim', 'fashion', 'jean', 'trousers']
     },
     {
-        image: 'images/products/IMG - 20260331 - WA0019.jpg',
+        image: 'images/products/IMG-20260331-WA0019.jpg',
         name: 'Jean Trousers',
         description: 'High-quality jean trousers designed for durability, convenience, and everyday use.',
         price: 'K55 000.00',
@@ -867,7 +867,7 @@ let products = [
         keywords: ['denim', 'fashion', 'jean', 'trousers']
     },
     {
-        image: 'images/products/IMG - 20260331 - WA0021.jpg',
+        image: 'images/products/IMG-20260331-WA0021.jpg',
         name: 'Jean Trousers',
         description: 'High-quality jean trousers designed for durability, convenience, and everyday use.',
         price: 'K55 000.00',
@@ -876,7 +876,7 @@ let products = [
         keywords: ['denim', 'fashion', 'jean', 'trousers']
     },
     {
-        image: 'images/products/IMG - 20260331 - WA0022.jpg',
+        image: 'images/products/IMG-20260331-WA0022.jpg',
         name: 'Jean Trousers',
         description: 'High-quality jean trousers designed for durability, convenience, and everyday use.',
         price: 'K55 000.00',
@@ -885,7 +885,7 @@ let products = [
         keywords: ['denim', 'fashion', 'jean', 'trousers']
     },
     {
-        image: 'images/products/IMG - 20260408 - WA0077.jpg',
+        image: 'images/products/IMG-20260408-WA0077.jpg',
         name: 'Metal Dish Rack',
         description: 'High-quality metal dish rack designed for durability, convenience, and everyday use.',
         price: '',
@@ -894,7 +894,7 @@ let products = [
         keywords: ['dish', 'metal', 'rack']
     },
     {
-        image: 'images/products/IMG - 20260409 - WA0004.jpg',
+        image: 'images/products/IMG-20260409-WA0004.jpg',
         name: 'Double Tank Electric Deep Fryer',
         description: 'High-quality double tank electric deep fryer designed for durability, convenience, and everyday use.',
         price: 'K360 000.00',
@@ -903,7 +903,7 @@ let products = [
         keywords: ['deep', 'double', 'electric', 'fryer', 'tank']
     },
     {
-        image: 'images/products/IMG - 20260409 - WA0005.jpg',
+        image: 'images/products/IMG-20260409-WA0005.jpg',
         name: 'Deep Fryer',
         description: 'High-quality deep fryer designed for durability, convenience, and everyday use.',
         price: 'K190 000.00',
@@ -912,7 +912,7 @@ let products = [
         keywords: ['deep', 'fryer']
     },
     {
-        image: 'images/products/IMG - 20260409 - WA0008.jpg',
+        image: 'images/products/IMG-20260409-WA0008.jpg',
         name: 'Crystal Glass Tumbler',
         description: 'High-quality crystal glass tumbler designed for durability, convenience, and everyday use.',
         price: 'K20 000.00',
@@ -921,7 +921,7 @@ let products = [
         keywords: ['crystal', 'glass', 'tumbler']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0000.jpg',
+        image: 'images/products/IMG-20260425-WA0000.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -930,7 +930,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0001.jpg',
+        image: 'images/products/IMG-20260425-WA0001.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -939,7 +939,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0002.jpg',
+        image: 'images/products/IMG-20260425-WA0002.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -948,7 +948,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0003.jpg',
+        image: 'images/products/IMG-20260425-WA0003.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -957,7 +957,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0004.jpg',
+        image: 'images/products/IMG-20260425-WA0004.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -966,7 +966,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0005.jpg',
+        image: 'images/products/IMG-20260425-WA0005.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -975,7 +975,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0006.jpg',
+        image: 'images/products/IMG-20260425-WA0006.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -984,7 +984,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0007.jpg',
+        image: 'images/products/IMG-20260425-WA0007.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -993,7 +993,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0009.jpg',
+        image: 'images/products/IMG-20260425-WA0009.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1002,7 +1002,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0010.jpg',
+        image: 'images/products/IMG-20260425-WA0010.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1011,7 +1011,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0011.jpg',
+        image: 'images/products/IMG-20260425-WA0011.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1020,7 +1020,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0012.jpg',
+        image: 'images/products/IMG-20260425-WA0012.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1029,7 +1029,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0014.jpg',
+        image: 'images/products/IMG-20260425-WA0014.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1038,7 +1038,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0016.jpg',
+        image: 'images/products/IMG-20260425-WA0016.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1047,7 +1047,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0017.jpg',
+        image: 'images/products/IMG-20260425-WA0017.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1056,7 +1056,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0018.jpg',
+        image: 'images/products/IMG-20260425-WA0018.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1065,7 +1065,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0019.jpg',
+        image: 'images/products/IMG-20260425-WA0019.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1074,7 +1074,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0020.jpg',
+        image: 'images/products/IMG-20260425-WA0020.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1083,7 +1083,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260425 - WA0021.jpg',
+        image: 'images/products/IMG-20260425-WA0021.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1092,7 +1092,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0014.jpg',
+        image: 'images/products/IMG-20260428-WA0014.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1101,7 +1101,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0015.jpg',
+        image: 'images/products/IMG-20260428-WA0015.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1110,7 +1110,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0016.jpg',
+        image: 'images/products/IMG-20260428-WA0016.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1119,7 +1119,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0018.jpg',
+        image: 'images/products/IMG-20260428-WA0018.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1128,7 +1128,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0019.jpg',
+        image: 'images/products/IMG-20260428-WA0019.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1137,7 +1137,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0020.jpg',
+        image: 'images/products/IMG-20260428-WA0020.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1146,7 +1146,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0021.jpg',
+        image: 'images/products/IMG-20260428-WA0021.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1155,7 +1155,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0022.jpg',
+        image: 'images/products/IMG-20260428-WA0022.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1164,7 +1164,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0023.jpg',
+        image: 'images/products/IMG-20260428-WA0023.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1173,7 +1173,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0025.jpg',
+        image: 'images/products/IMG-20260428-WA0025.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1182,7 +1182,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260428 - WA0026.jpg',
+        image: 'images/products/IMG-20260428-WA0026.jpg',
         name: 'Decorative Curtains',
         description: 'Elegant decorative curtains designed to enhance home interiors with style, privacy, and light control.',
         price: 'K220 000.O0/ 3 pieces',
@@ -1191,7 +1191,7 @@ let products = [
         keywords: ['curtains', 'decorative', 'home decor', 'living room', 'window curtains']
     },
     {
-        image: 'images/products/IMG - 20260430 - WA0037.jpg',
+        image: 'images/products/IMG-20260430-WA0037.jpg',
         name: 'Descent Suits',
         description: 'High-quality descent suits designed for durability, convenience, and everyday use.',
         price: 'K370 000.00',
@@ -1200,7 +1200,7 @@ let products = [
         keywords: ['descent', 'suits']
     },
     {
-        image: 'images/products/IMG - 20260501 - WA0011.jpg',
+        image: 'images/products/IMG-20260501-WA0011.jpg',
         name: 'Food Warmer (Thermos Containers) LUNCH BOXES',
         description: 'High-quality food warmer (thermos containers) designed for durability, convenience, and everyday use.',
         price: 'k30 000.00 Each',
@@ -1227,7 +1227,7 @@ let products = [
         keywords: ['(thermos', 'box', 'containers)', 'lunch']
     },
     {
-        image: 'images/products/IMG - 20260503 - WA0002.jpg',
+        image: 'images/products/IMG-20260503-WA0002.jpg',
         name: 'Electric Kettle',
         description: 'Fast boiling electric kettle ideal for preparing tea, coffee, and hot water efficiently.',
         price: 'K80 000',
