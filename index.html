@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAKALOWOSHA PRINTING, DESIGNING AND FASHIONS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/LOGO.png" type="image/png">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <img src="images/LOGO.png" alt="NAKALOWOSHA Logo" class="loading-logo">
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/LOGO.png" alt="NAKALOWOSHA" class="logo">
+                <span>NAKALOWOSHA</span>
+            </div>
+            <div class="nav-search">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <button id="search-btn">🔍</button>
+            </div>
+            <div class="nav-cart">
+                <button id="cart-btn" class="cart-btn">
+                    🛒 <span id="cart-count">0</span>
+                </button>
+            </div>
+            <div class="nav-menu">
+                <button id="menu-toggle" class="menu-toggle">☰</button>
+                <ul class="nav-links">
+                    <li><a href="#" data-section="home">Home</a></li>
+                    <li><a href="#" data-section="about">About Us</a></li>
+                    <li><a href="#" data-section="contact">Contact Us</a></li>
+                    <li><a href="#" data-section="feedback">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home-section" class="section active">
+        <!-- Hero Banner -->
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="brand-name">NAKALOWOSHA</h1>
+                <p>Discover luxury products for your lifestyle</p>
+            </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="categories">
+            <button class="category-btn active" data-category="all">All Products</button>
+            <button class="category-btn" data-category="kitchen">Kitchen Tools</button>
+            <button class="category-btn" data-category="fashion">Fashion and Clothing</button>
+            <button class="category-btn" data-category="household">Household Tools</button>
+            <button class="category-btn" data-category="sports">Sports Clothing</button>
+            <button class="category-btn" data-category="others">Others</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be dynamically loaded here -->
+        </div>
+
+        <!-- WhatsApp Button -->
+        <div class="whatsapp-float">
+            <a href="https://wa.me/265882294817" target="_blank" class="whatsapp-btn">
+                <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp">
+                <span>Chat with us</span>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/LOGO.png" alt="NAKALOWOSHA">
+                    <p>Premium Printing, Designing & Fashions</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" data-section="about">About Us</a>
+                    <a href="#" data-section="contact">Contact</a>
+                    <a href="#" data-section="feedback">Feedback</a>
+                </div>
+                <div class="footer-social">
+                    <p class="social-title">Follow us on:</p>
+                    <div class="social-links">
+                        <span>X</span>
+                        <span>Facebook</span>
+                        <span>Instagram</span>
+                    </div>
+                    <a href="https://chat.whatsapp.com/DLyeCfm8WA633VxztRD0VT?mode=hqrt1" target="_blank" class="btn-whatsapp-group">Join Our WhatsApp Group</a>
+                    <p class="footer-location">Location: Mzimba South, Champhira</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- Product Details Section -->
+    <section id="product-details-section" class="section">
+        <div class="product-details">
+            <div class="product-image">
+                <img id="details-image" src="" alt="">
+            </div>
+            <div class="product-info">
+                <h2 id="details-name"></h2>
+                <p id="details-description"></p>
+                <div class="price-section">
+                    <span class="price" id="details-price"></span>
+                    <span class="promotion" id="details-promotion"></span>
+                </div>
+                <div class="sizes">
+                    <label>Size:</label>
+                    <select id="size-select"></select>
+                    <input type="text" id="custom-size-input" placeholder="Enter custom size" style="display: none; margin-top: 10px; padding: 10px; border: 2px solid #ff6b35; border-radius: 5px; background: rgba(255, 107, 53, 0.1); color: #ffffff;">
+                </div>
+                <div class="quantity">
+                    <label>Quantity:</label>
+                    <button id="qty-minus">-</button>
+                    <span id="qty-value">1</span>
+                    <button id="qty-plus">+</button>
+                </div>
+                <div class="actions">
+                    <button id="details-add-cart" class="btn-primary">Add to Cart</button>
+                    <button id="details-buy-now" class="btn-secondary">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <button id="back-to-home" class="back-btn">← Back to Home</button>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="cart-section" class="section">
+        <h1>Your Cart</h1>
+        <div id="cart-items"></div>
+        <div class="cart-total">
+            <h3>Total: K<span id="cart-total">0</span></h3>
+            <button id="buy-all" class="btn-primary">Buy All Products</button>
+        </div>
+        <button id="back-to-home-cart" class="back-btn">← Back to Home</button>
+    </section>
+
+    <!-- Checkout Section -->
+    <section id="checkout-section" class="section">
+        <h1>Checkout</h1>
+        <div class="checkout-form">
+            <div class="payment-methods">
+                <h3>Select Payment Method</h3>
+                <div class="payment-options" id="payment-options">
+                    <div class="payment-option" data-method="airtel">
+                        <img src="images/payments/AIRTEL.jpeg" alt="Airtel Money">
+                        <div>
+                            <strong>Airtel Money</strong><br>
+                            0994537369<br>
+                            Name: Kettie Masewo
+                        </div>
+                    </div>
+                    <div class="payment-option" data-method="mpamba">
+                        <img src="images/payments/MPAMBA.jpeg" alt="TNM Mpamba">
+                        <div>
+                            <strong>TNM Mpamba</strong><br>
+                            0882294817<br>
+                            Name: Kettie Masewo
+                        </div>
+                    </div>
+                    <div class="payment-option" data-method="national">
+                        <img src="images/payments/NATIONAL BANK.jpg" alt="National Bank">
+                        <div>
+                            <strong>National Bank</strong><br>
+                            Account Number: 1007620744<br>
+                            Name: Kettie Masewo
+                        </div>
+                    </div>
+                </div>
+                <button id="continue-to-details" class="btn-secondary">Continue to Payment Details</button>
+            </div>
+            <div class="payment-details hidden" id="payment-details">
+                <div class="payment-summary">
+                    <h3>Payment Information</h3>
+                    <p id="selected-payment-text">Choose a payment method to continue.</p>
+                </div>
+                <div class="form-fields">
+                    <input type="text" id="transaction-id" placeholder="Transaction ID" required>
+                    <input type="text" id="account-name" placeholder="Account Name Used for Payment" required>
+                    <input type="text" id="delivery-address" placeholder="Delivery Address" required>
+                    <input type="tel" id="phone-number" placeholder="Phone Number" required>
+                    <select id="courier-select" required>
+                        <option value="">Select Courier</option>
+                        <option value="CTS Courier">CTS Courier</option>
+                        <option value="Speed Courier">Speed Courier</option>
+                        <option value="Malawi Post Corporation (MPC)">Malawi Post Corporation (MPC)</option>
+                        <option value="Bus Service (SOSOSO, MATOURS)">Bus Service (SOSOSO, MATOURS)</option>
+                        <option value="Minibus/Taxi Drivers">Minibus/Taxi Drivers</option>
+                        <option value="others">Others</option>
+                    </select>
+                    <input type="text" id="custom-courier" placeholder="Specify Courier" style="display:none;">
+                    <button id="confirm-payment" class="btn-primary">Confirm Payment</button>
+                </div>
+            </div>
+        </div>
+        <button id="back-to-cart" class="back-btn">← Back to Cart</button>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-section" class="section">
+        <div class="about-content">
+            <h1>About NAKALOWOSHA</h1>
+            <p>NAKALOWOSHA PRINTING, DESIGNING AND FASHIONS is a premier African digital commerce platform specializing in premium printing, designing, and fashion products. We bring luxury and quality to your doorstep with our curated collection of high-end items, from elegant home decor to stylish fashion pieces.</p>
+            <p>Our commitment to excellence, innovation, and customer satisfaction drives us to deliver unparalleled shopping experiences. Discover the best in African craftsmanship and modern design.</p>
+        </div>
+        <button id="back-to-home-about" class="back-btn">← Back to Home</button>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact-section" class="section">
+        <div class="contact-content">
+            <h1>Contact Us</h1>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/265882294817" target="_blank">+265 882 294 817</a>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone (TNM)</h3>
+                    <a href="tel:0882294817">088 229 4817</a>
+                </div>
+            </div>
+        </div>
+        <button id="back-to-home-contact" class="back-btn">← Back to Home</button>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback-section" class="section">
+        <div class="feedback-content">
+            <h1>Feedback</h1>
+            <p>We value your feedback! Share your thoughts with us.</p>
+            <div class="feedback-list">
+                <div class="feedback-card"><p>“Fast delivery and the products were even better than expected.”</p><span>- Thokozani M.</span></div>
+                <div class="feedback-card"><p>“Excellent quality, very reliable service every time.”</p><span>- Grace N.</span></div>
+                <div class="feedback-card"><p>“The clothes arrived on time and the fabric feels premium.”</p><span>- Mercy K.</span></div>
+                <div class="feedback-card"><p>“I loved the packaging and the delivery was quick and accurate.”</p><span>- Peter C.</span></div>
+                <div class="feedback-card"><p>“Great customer service, I felt supported at every step.”</p><span>- Sarah L.</span></div>
+                <div class="feedback-card"><p>“Very happy with the product quality and the fast delivery.”</p><span>- Joseph W.</span></div>
+                <div class="feedback-card"><p>“Beautiful designs and the order arrived exactly as described.”</p><span>- Anitha B.</span></div>
+                <div class="feedback-card"><p>“Outstanding quality. I will order again for sure.”</p><span>- Chimwala P.</span></div>
+                <div class="feedback-card"><p>“The delivery was prompt and the items were carefully packed.”</p><span>- Esther M.</span></div>
+                <div class="feedback-card"><p>“A luxury shopping experience with fast response times.”</p><span>- Emma T.</span></div>
+                <div class="feedback-card"><p>“Superb product quality and excellent delivery tracking.”</p><span>- David N.</span></div>
+                <div class="feedback-card"><p>“This is now my go-to store for premium home and fashion items.”</p><span>- Linda Z.</span></div>
+                <div class="feedback-card"><p>“Impressive attention to detail and very trustworthy delivery.”</p><span>- Mwanza S.</span></div>
+                <div class="feedback-card"><p>“Every order has been perfect and the delivery always arrives fast.”</p><span>- Rachel L.</span></div>
+                <div class="feedback-card"><p>“Amazing products, especially the fabrics and kitchen accessories.”</p><span>- Adrian K.</span></div>
+                <div class="feedback-card"><p>“The best quality I have seen in local online stores.”</p><span>- Naomi J.</span></div>
+                <div class="feedback-card"><p>“Friendly support and very smooth delivery experience.”</p><span>- Blessings C.</span></div>
+                <div class="feedback-card"><p>“Love the style, the delivery arrived in perfect condition.”</p><span>- Henry F.</span></div>
+                <div class="feedback-card"><p>“Fast checkout and great product quality, highly recommended.”</p><span>- Mary G.</span></div>
+                <div class="feedback-card"><p>“The order came early and the product quality was amazing.”</p><span>- Zainab H.</span></div>
+                <div class="feedback-card"><p>“I am impressed with the reliable service and premium feel.”</p><span>- Victor P.</span></div>
+                <div class="feedback-card"><p>“Excellent delivery. The items arrived exactly when promised.”</p><span>- Linda M.</span></div>
+                <div class="feedback-card"><p>“Premium quality, fast delivery, and very helpful team.”</p><span>- Samuel D.</span></div>
+                <div class="feedback-card"><p>“The products are beautifully designed and delivered with care.”</p><span>- Amy N.</span></div>
+                <div class="feedback-card"><p>“Amazing quality. I always trust this store for special orders.”</p><span>- Daniel M.</span></div>
+                <div class="feedback-card"><p>“Very satisfied with the fast delivery and premium packaging.”</p><span>- Patricia K.</span></div>
+                <div class="feedback-card"><p>“Everything arrived in perfect shape and the quality is top notch.”</p><span>- Andrew B.</span></div>
+                <div class="feedback-card"><p>“Great attention to quality and fast courier service.”</p><span>- Felista S.</span></div>
+                <div class="feedback-card"><p>“I keep coming back because the products are always excellent.”</p><span>- Michael T.</span></div>
+                <div class="feedback-card"><p>“Highly recommended for premium products and quick delivery.”</p><span>- Esther N.</span></div>
+            </div>            <a href="https://wa.me/265882294817?text=Hello%20NAKALOWOSHA,%20I%20have%20feedback:" target="_blank" class="btn-primary">Send Feedback via WhatsApp</a>
+        </div>
+        <button id="back-to-home-feedback" class="back-btn">← Back to Home</button>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="admin-section" class="section">
+        <div class="admin-login">
+            <h1>Admin Login</h1>
+            <input type="password" id="admin-password" placeholder="Enter Password">
+            <button id="admin-login-btn">Login</button>
+        </div>
+        <div class="admin-panel" style="display:none;">
+            <h1>Admin Panel</h1>
+            <form id="product-form">
+                <input type="file" id="product-image" accept="image/*" required>
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <textarea id="product-description" placeholder="Description" required></textarea>
+                <input type="text" id="product-price" placeholder="Price (e.g., K370 000.00)" required>
+                <input type="text" id="product-sizes" placeholder="Available Sizes (comma-separated)" required>
+                <input type="text" id="product-promotion" placeholder="Promotion %" required>
+                <input type="text" id="product-keywords" placeholder="Keywords/Tags (comma-separated)" required>
+                <button type="submit" class="btn-primary">Add Product</button>
+            </form>
+        </div>
+        <button id="back-to-home-admin" class="back-btn">← Back to Home</button>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
